@@ -4,6 +4,8 @@ The idea, the stories and the planned design of nac, a case management system fo
 
 Start with [the idea](idea.md). It takes about three minutes.
 
+The same stories, with a short film for each, are on the website: https://nac-crm.github.io
+
 ## Four stories
 
 In each one, Sam asks for something and Priya owns the request. Only the place changes. All the people and organisations are made up, and each story ends by saying which parts are real.
